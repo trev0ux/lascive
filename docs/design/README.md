@@ -1,0 +1,3 @@
+# Design references
+Place exported PNG/JPG screenshots here, grouped by creator and consumer. Suggested names: creator/overview-desktop.png, consumer/storefront-mobile.png, consumer/quiz-01-mobile.png, consumer/fragrance-details-mobile.png, landing-desktop.png, landing-mobile.png. Include all states and viewport dimensions when available. Figma: https://www.figma.com/design/LL5YDdzg4K0DmWoQHsCaYf
+Screenshots are design inputs, not approved regression baselines. Do not claim visual fidelity until inspected and compared. Avoid personal data, credentials and unauthorized assets in this public repository.
